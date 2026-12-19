@@ -1,4 +1,4 @@
-# SoftwareSecurity_Report
+# Software Security Report
 
 Artemis Financial is a financial consulting company that needs to improve the security of its software application. The company wanted to protect sensitive information and make sure data could be transferred securely. My task was to improve the application by implementing secure communications and a verification process, and identifying potential security vulnerabilities.
 
